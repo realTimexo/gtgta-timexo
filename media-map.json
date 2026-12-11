@@ -1,0 +1,61 @@
+{
+  "site": "",
+  "revision": "hf-2026-12-09",
+  "videos": {
+    "downloading-720.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/downloading-720.mp4",
+      "size": 25731812
+    },
+    "downloading.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/downloading.mp4",
+      "size": 52214894
+    },
+    "downloading-2160.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/downloading-2160.mp4",
+      "size": 152653793
+    },
+    "opening-720.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/opening-720.mp4",
+      "size": 187251601
+    },
+    "studio-720.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/studio-720.mp4",
+      "size": 11559553
+    },
+    "studio.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/studio.mp4",
+      "size": 22426947
+    },
+    "studio-2160.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/studio-2160.mp4",
+      "size": 63080899
+    },
+    "title-720.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/title-720.mp4",
+      "size": 4909479
+    },
+    "title.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/title.mp4",
+      "size": 9925139
+    },
+    "title-2160.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/title-2160.mp4",
+      "size": 19930216
+    },
+    "wasted-720.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/wasted-720.mp4",
+      "size": 1351738
+    },
+    "wasted.mp4": {
+      "url": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/media/wasted.mp4",
+      "size": 2295984
+    }
+  },
+  "images": {
+    "cover.webp": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/images/cover.webp",
+    "cover-2160.webp": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/images/cover-2160.webp",
+    "downloading-still.webp": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/images/downloading-still.webp",
+    "download-logo.png": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/images/download-logo.png",
+    "GTGTA-graph.png": "https://huggingface.co/datasets/maltsoup/gta6webport-media/resolve/main/images/GTGTA-graph.png"
+  }
+}
